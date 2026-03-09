@@ -1,5 +1,6 @@
 let allIssues = [];
 
+
 function handleLogin() {
     const user = document.getElementById('username').value;
     const pass = document.getElementById('password').value;
@@ -27,6 +28,7 @@ async function fetchIssues() {
         showSpinner(false);
     }
 }
+
 
 function displayIssues(issues) {
     const container = document.getElementById('issue-container');
@@ -118,3 +120,4 @@ function closeModal() {
 function showSpinner(show) {
     document.getElementById('spinner').style.display = show ? 'block' : 'none';
 }
+
